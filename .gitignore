@@ -1,0 +1,45 @@
+# .NET
+bin/
+obj/
+*.user
+.vs/
+.vscode/
+*.suo
+*.swp
+appsettings.Development.json
+appsettings.Local.json
+
+# Frontend
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+frontend/.env*
+
+# macOS
+.DS_Store
+*.DS_Store
+
+# Docker
+.docker/
+
+# Logs
+*.log
+logs/
+
+# Test results
+TestResults/
+coverage/
+.nyc_output/
+
+# Rider / JetBrains
+.idea/
+*.iml
+
+# Playwright
+test-results/
+playwright-report/
+
+# NuGet
+*.nupkg

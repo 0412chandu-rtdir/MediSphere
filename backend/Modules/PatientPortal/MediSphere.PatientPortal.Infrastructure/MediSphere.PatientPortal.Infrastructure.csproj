@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\MediSphere.PatientPortal.Application\MediSphere.PatientPortal.Application.csproj" />
+    <!-- Read from other modules' DbContexts -->
+    <ProjectReference Include="..\..\Patients\MediSphere.Patients.Infrastructure\MediSphere.Patients.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\Appointments\MediSphere.Appointments.Infrastructure\MediSphere.Appointments.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\ClinicalRecords\MediSphere.ClinicalRecords.Infrastructure\MediSphere.ClinicalRecords.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\Prescriptions\MediSphere.Prescriptions.Infrastructure\MediSphere.Prescriptions.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

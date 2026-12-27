@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\MediSphere.Fhir.Application\MediSphere.Fhir.Application.csproj" />
+    <ProjectReference Include="..\..\..\Modules\Patients\MediSphere.Patients.Infrastructure\MediSphere.Patients.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\..\Modules\Providers\MediSphere.Providers.Infrastructure\MediSphere.Providers.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\..\Modules\Appointments\MediSphere.Appointments.Infrastructure\MediSphere.Appointments.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\..\Modules\ClinicalRecords\MediSphere.ClinicalRecords.Infrastructure\MediSphere.ClinicalRecords.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

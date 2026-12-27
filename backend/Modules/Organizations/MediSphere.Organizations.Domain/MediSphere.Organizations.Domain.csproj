@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <AssemblyName>MediSphere.Organizations.Domain</AssemblyName>
+    <RootNamespace>MediSphere.Organizations.Domain</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\BuildingBlocks\MediSphere.Domain\MediSphere.Domain.csproj" />
+  </ItemGroup>
+
+</Project>
